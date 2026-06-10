@@ -1,0 +1,36 @@
+# Checkpoint files (too large)
+checkpoints/
+!checkpoints/.gitkeep
+
+# Saved data (Shapley values, beta, figures)
+saved/*.pt
+saved/*.npy
+saved/*.png
+saved/beta/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temp files
+*.tmp
+_tmp_*.py
+_t2.py
+_t3.py
+_gen_figs.py
+
+# IDE
+.vscode/
+.idea/
+
+# Paper files
+*.docx
+*.txt
+ch3.txt
+ch4.txt
+
+# Dataset
+dataset/__pycache__/
+
+# Kaggle pack output
+kaggle_upload.zip
