@@ -109,7 +109,7 @@ for ax_idx, (data, title) in enumerate([
 fig.suptitle('Figure 4: t-SNE Feature Space Visualization (10 CIFAR-100 Classes)',
              fontsize=15, fontweight='bold')
 plt.tight_layout()
-out_path = os.path.join(OUT, 'fig4_tsne.png')
-plt.savefig(out_path, dpi=250, bbox_inches='tight', facecolor='white')
+out_path = os.path.join(OUT, 'fig4_tsne.svg')
+plt.savefig(out_path, format='svg', bbox_inches='tight', facecolor='white')
 plt.close()
 print(f'Saved: {out_path}')

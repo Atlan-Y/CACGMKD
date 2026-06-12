@@ -271,7 +271,7 @@ for i, (color, label) in enumerate(items):
     ax.text(lx + 1.1, ly + 0.25, label, ha='center', va='center', fontsize=8,
             color='white' if color not in [C_FEAT] else '#333')
 
-out_path = os.path.join(OUT, 'fig1_framework.png')
-plt.savefig(out_path, dpi=300, bbox_inches='tight', facecolor='white', edgecolor='none')
+out_path = os.path.join(OUT, 'fig1_framework.svg')
+plt.savefig(out_path, format='svg', bbox_inches='tight', facecolor='white', edgecolor='none')
 plt.close()
 print(f'Saved: {out_path}')

@@ -48,7 +48,7 @@ for x in range(0, 101, 10):
     ax.axvline(x=x-0.5, color='white', linewidth=0.5, alpha=0.5)
 
 plt.tight_layout()
-plt.savefig(os.path.join(OUT, 'fig2_shapley_heatmap.png'), dpi=250, bbox_inches='tight',
+plt.savefig(os.path.join(OUT, 'fig2_shapley_heatmap.svg'), format='svg', bbox_inches='tight',
             facecolor='white', edgecolor='none')
 plt.close()
 print('Fig2 saved (horizontal layout)')
@@ -128,7 +128,7 @@ fig.suptitle(
     fontsize=14, fontweight='bold', y=1.01)
 
 plt.tight_layout()
-plt.savefig(os.path.join(OUT, 'fig3_channel_weights.png'), dpi=250, bbox_inches='tight',
+plt.savefig(os.path.join(OUT, 'fig3_channel_weights.svg'), format='svg', bbox_inches='tight',
             facecolor='white', edgecolor='none')
 plt.close()
 print('Fig3 saved (improved layout)')
